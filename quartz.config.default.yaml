@@ -8,7 +8,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: kjhcfad.github.io/Duo-Vault-Two
   ignorePatterns:
     - private
     - templates
@@ -99,7 +99,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: false
     options:
-      theme: Tokyo Night
+      theme: "Rho Zero"
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
