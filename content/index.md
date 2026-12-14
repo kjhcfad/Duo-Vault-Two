@@ -20,10 +20,10 @@ aliases:
 [[CHEMISTRY]]
 
 ### Physics
-[[PHYSICS]]]
+[[PHYSICS]]
 
 ### Theology & Philosophy
-[[THEOLOGY AND PHILOSOPHY]]]
+[[THEOLOGY AND PHILOSOPHY]]
 
 ### english
 [[ENGLISH]]
