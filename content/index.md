@@ -1,5 +1,6 @@
 ---
 title: Home
+aliases:
 ---
 
 # DUO.
@@ -13,17 +14,19 @@ title: Home
 ## SUBJECTS
 
 ### Biology
-[[subjects/Biology/BIOLOGY|Biology]]
+[[BIOLOGY]]
 
 ### Chemistry
-[[subjects/Chemistry/CHEMISTRY|Chemistry]]
+[[CHEMISTRY]]
 
 ### Physics
-[[subjects/Physics/PHYSICS|Physics]]
+[[PHYSICS]]]
 
 ### Theology & Philosophy
-[[subjects/TP/TP|Theology & Philosophy]]
+[[THEOLOGY AND PHILOSOPHY]]]
 
+### english
+[[ENGLISH]]
 ---
 
 *Collect. Understand. Create. Improve.*

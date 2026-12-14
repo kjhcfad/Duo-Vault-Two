@@ -108,3 +108,11 @@ So long lives this, and this gives life to thee.
 - The sonnet ends on a rhyming couplet which sums up the ideas in the poem
 - It suggests that the truth of the poem will last forever,
 
+## essay help:
+### 1. "Shall I compare thee to a summer's day?"
+- **Device:** Rhetorical question and metaphor
+- **Effect:** The rhetorical question shows the admiration that the speaker has for their loved one. Comparing it to summer suggest feelings of warmth, beauty and happiness.
+- **Importance:**
+
+
+
