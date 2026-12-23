@@ -1,4 +1,4 @@
 [[Power, Current and resitance]]
-[[Transformer Equation]]
+[[Transformer equation]]
 
 [[Transformer-Diagram.png]]
