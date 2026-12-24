@@ -54,9 +54,58 @@
 Euk... = Complex, Nucleus, Big
 Prok... = Simple, No nucleus, Small
 
-## misc. notes:
+## comparing prokaryotic and eukaryotic cells:
 
 - Cytoplasm - An organelle present in animal, plant and bacterial cells. Chemical reactions take place here in a cell.
 - Mitochondria - An organelle present in animal and plant cells. Respiration takes place here in a cell.
+- Cell membrane - An organelle present in animal, plant and bacterial cells. Controls what comes in and out of the cell.
+- Nucleus - An organelle present in animal and plant cells. Controls all the processes that occur in the cell.
+- Chloroplast - An organelle present in plant cells. Where photosynthesis takes place.
 - Bacterial cells have circular DNA.
 - Animal and Plant cells have linear DNA.
+
+
+| x             | plant cells | animal cells | bacterial cells | purpose                                    |
+| ------------- | ----------- | ------------ | --------------- | ------------------------------------------ |
+| Cytoplasm     | X           | X            | X               | Where chemical reactions occur             |
+| Mitochondria  | X           | X            |                 | Where respiration occurs                   |
+| Cell membrane | X           | X            | X               | Controls what comes in and out of the cell |
+| Nucleus       | X           | X            |                 | Controls all of the processes in the cell  |
+| Chloroplast   | X           |              |                 | Where photosynthesis occurs                |
+|               |             |              |                 |                                            |
+
+## unicellular and multicellular organisms:
+
+- Unicellular organisms:
+	- Uni = One
+	- Made of cells
+	- Made of one cell
+	- Can complete all of the life processes by themselves
+
+- Multicellular organisms:
+	- Multi = Many
+	- Made of cells
+	- Made of many cells
+	- Work together to carry out life processes
+
+- Organisation:
+	1. Cell
+	2. Tissue
+	3. Organ
+	4. Organ system
+	5. Organism
+
+## surface area to volume ratio:
+
+- SA:V - How large an object's surface area is compared to its value.
+- Smaller object = Larger surface area compared to volume
+- Larger object = Smaller surface area compared to volume
+	- Eg. SA1: 1x1x6 = 6 | SA2: 2x2x6 = 24
+		- V1: 1x1x1 = 1 | V2: 2x2x2 = 8
+		- SA1:V1 = 6:1 | SA2:V2 = 3:1
+
+
+## the need for exchange surfaces:
+
+- Smaller organisms can exchange substances across their surfaces quickly enough to survive.
+- Smaller organisms have a larger surface area compared to their volume.
