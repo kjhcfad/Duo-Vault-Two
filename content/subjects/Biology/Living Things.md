@@ -109,3 +109,18 @@ Prok... = Simple, No nucleus, Small
 
 - Smaller organisms can exchange substances across their surfaces quickly enough to survive.
 - Smaller organisms have a larger surface area compared to their volume.
+
+## the need for organ systems:
+
+- Organisms must take in substances from the environment that they need to survive. 
+- These substances need to reach all parts of the organism. 
+- Waste produced throughout the organism also needs to be removed.
+- Unicellular organisms complete all the life processes by themselves, but cells working together as a multicellular organism is a good strategy for success. 
+- However, as more cells join together, it becomes more difficult for substances to get to every cell. 
+- The solution is to have organ systems, each focusing on a job. 
+- The systems work together to provide for every cell's need.
+
+## the need for transport systems:
+
+- Vessel - A tube that carries a liquid through an organism.
+- Transport systems have close contact with cells in the body.
