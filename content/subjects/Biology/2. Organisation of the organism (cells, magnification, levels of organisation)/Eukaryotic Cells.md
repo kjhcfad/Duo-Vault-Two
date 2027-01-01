@@ -52,5 +52,40 @@
 
 ## fungi:
 
+- A group of non-photosynthetic eukaryotic organisms with cell walls.
 - Eukaryotic
-- 
+- Includes multicellular mushrooms and moulds
+- Important part of diet
+- Used to make food such as bread, wine, beer and soy sauce.
+- Study of fungi is called mycology.
+- Some mushroom are pathogenic.
+
+- Cell wall - Provides support.
+- Vacuole - Storage site.
+- Mitochondria - Site of respiration.
+- Nucleus - Controls the cell.
+- Ribosome - Protein synthesis.
+- Cell Membrane - Controls what comes in and out.
+- Cytoplasm - Where reactions occur.
+
+- They have no chloroplasts, which are the green things. This is because they don't photosynthesise.
+- Nucleus has strands of DNA inside it.
+- Mitochondrion is orange with a squiggly line inside of it.![[Screenshot 2027-01-01 at 17.47.18.png]]
+- Side note: I'm guessing it doesn't actually have an orange squiggly line, but who knows, I'm not great at biology.
+
+- Permanent vacuole stores important molecules.
+- Examples of fungal disease:
+	- Ash dieback
+	- Rose black spot
+	- Barley powdery mildew
+
+## protists:
+
+- Eukaryotic organisms that aren't plants, animals or fungi.
+- None of them contain more than one clearly defined differentiated tissue.
+- Slime Moulds and Algae are multicellular protists
+- **Giardia** causes the **diarrhoeal** illness called **giardiasis**.
+- **Five** species of **Plasmodium** cause **malaria**.
+- Trypanosomes cause lots of diseases, including the fatal sleeping sickness and Chagas disease.
+- The potato famine was caused by a disease called **late blight** that comes from a fungus-like protsit called Phytophtora infestans.
+- In 1852, the potato crops began to recover from the Potato Famine.
